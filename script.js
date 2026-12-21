@@ -5,6 +5,7 @@ const i18n = {
       cases: "CASES",
       stack: "STACK",
       about: "SOBRE",
+      newsletter: "NEWSLETTER",
       contact: "CONTATO"
     },
     hero: {
@@ -76,6 +77,7 @@ const i18n = {
       cases: "CASES",
       stack: "STACK",
       about: "ABOUT",
+      newsletter: "NEWSLETTER",
       contact: "CONTACT"
     },
     hero: {
@@ -147,6 +149,7 @@ const i18n = {
       cases: "CASOS",
       stack: "STACK",
       about: "SOBRE MÍ",
+      newsletter: "NEWSLETTER",
       contact: "CONTACTO"
     },
     hero: {
