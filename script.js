@@ -59,6 +59,11 @@ const i18n = {
       heading: "MANIFESTO",
       quote: "“Audiovisual é texto, som, luz e câmera — mas também é o trabalho de pessoas motivadas, prazos respeitados e processos claros.”"
     },
+    newsletter: {
+      intro: "Conheça minha newsletter sobre o mercado de produção audiovisual",
+      desc: "Processos, IA e narrativa para escalar o audiovisual corporativo com resultado real.",
+      cta: "Assinar no LinkedIn ↗"
+    },
     contact: {
       heading: "CONTATO",
       location: "São Paulo, SP (Brasil)",
@@ -125,6 +130,11 @@ const i18n = {
       heading: "MANIFESTO",
       quote: "“Audiovisual is text, sound, light, and camera — but it is also the work of motivated people, respected deadlines, and clear processes.”"
     },
+    newsletter: {
+      intro: "Discover my newsletter on the audiovisual production market",
+      desc: "Processes, AI, and storytelling to scale corporate audiovisual with real results.",
+      cta: "Subscribe on LinkedIn ↗"
+    },
     contact: {
       heading: "CONTACT",
       location: "São Paulo, SP (Brazil)",
@@ -190,6 +200,11 @@ const i18n = {
     about: {
       heading: "MANIFIESTO",
       quote: "“El audiovisual es texto, sonido, luz y cámara — pero también es el trabajo de personas motivadas, plazos respetados y procesos claros.”"
+    },
+    newsletter: {
+      intro: "Conoce mi newsletter sobre el mercado de producción audiovisual",
+      desc: "Procesos, IA y narrativa para escalar el audiovisual corporativo con resultados reales.",
+      cta: "Suscribirse en LinkedIn ↗"
     },
     contact: {
       heading: "CONTACTO",

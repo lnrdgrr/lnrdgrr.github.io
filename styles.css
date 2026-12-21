@@ -462,6 +462,90 @@ body {
   max-width: 26ch;
 }
 
+/* Newsletter em Destaque */
+.newsletter-section {
+  padding: clamp(3rem, 6vw, 5.5rem) clamp(1rem, 3vw, 2.5rem);
+  background-color: var(--accent-magenta);
+  color: var(--text-main);
+  border-bottom: 2px solid var(--text-main);
+}
+
+.newsletter-intro {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.newsletter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+  background-color: var(--bg-main);
+  border: 2px solid var(--text-main);
+  box-shadow: 6px 6px 0 var(--text-main);
+}
+
+.newsletter-logo-wrap {
+  flex-shrink: 0;
+}
+
+.newsletter-logo {
+  display: block;
+  width: clamp(72px, 10vw, 110px);
+  height: auto;
+}
+
+.newsletter-title {
+  font-size: clamp(1.65rem, 3.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.65rem;
+}
+
+.newsletter-desc {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  color: var(--text-secondary);
+  line-height: 1.45;
+  margin-bottom: 1.35rem;
+  max-width: 52ch;
+}
+
+.newsletter-cta {
+  display: inline-block;
+  padding: 0.8rem 1.35rem;
+  background-color: var(--text-main);
+  color: var(--accent-green);
+  border: 2px solid var(--text-main);
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.newsletter-cta:hover,
+.newsletter-cta:focus-visible {
+  background-color: var(--accent-green);
+  color: var(--text-main);
+  outline: none;
+}
+
+@media (min-width: 640px) {
+  .newsletter-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 2.25rem;
+  }
+}
+
 /* Footer / Contato */
 .site-footer {
   padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 3vw, 2.5rem) 2rem;
